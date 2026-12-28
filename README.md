@@ -134,6 +134,6 @@ Aplikasi menggunakan **autentikasi komersial** (`POST /api/auth/register` & `POS
 
 ## 9. License & Acknowledgments
 
-- **Lisensi:** MIT License.
+- **Lisensi:** *All Rights Reserved* — Hak Kekayaan Intelektual (IP) dan hak cipta sepenuhnya milik tim LahirLagi. Repositori ini bersifat publik semata-mata untuk keperluan tinjauan dan *smoke test* dewan juri **GDGoC IPB University Tech League 2026**.
 - **Data:** Seluruh nama pengguna, koordinat, dan transaksi pada aplikasi ini adalah **data sintetis/fiktif** untuk keperluan pengujian dan demonstrasi.
 - **Deklarasi AI:** Proyek ini menggunakan Google Gemini API (`@google/genai`) untuk orkestrasi agen *function calling*, klasifikasi foto, dan asisten percakapan, serta alat bantu AI untuk pengembangan kode sesuai ketentuan orisinalitas GDGoC Tech League 2026.

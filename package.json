@@ -20,7 +20,8 @@
     "gemini",
     "human-in-the-loop"
   ],
-  "license": "MIT",
+  "private": true,
+  "license": "UNLICENSED",
   "dependencies": {
     "@google/genai": "^1.0.0",
     "cors": "^2.8.5",
